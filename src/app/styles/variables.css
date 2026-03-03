@@ -2,23 +2,23 @@
   /* Base units */
   /* --vw is set by ThemeProvider */
 
-  /* --background: #f5f5f5;;;;;;
-  --card: #ffffff;;;;;;
-  --foreground: #1c1c1c;;;;;;
-  --primary-cta: #511f1f;;;;;;
-  --secondary-cta: #ffffff;;;;;;
-  --accent: #e63946;;;;;;
-  --background-accent: #e8bea8;;;;;; */
+  /* --background: #fffafa;;;;;;;
+  --card: #fff7f7;;;;;;;
+  --foreground: #1a0000;;;;;;;
+  --primary-cta: #e63946;;;;;;;
+  --secondary-cta: #ffffff;;;;;;;
+  --accent: #f5c4c7;;;;;;;
+  --background-accent: #f09199;;;;;;; */
 
-  --background: #f5f5f5;;;;;;
-  --card: #ffffff;;;;;;
-  --foreground: #1c1c1c;;;;;;
-  --primary-cta: #511f1f;;;;;;
-  --primary-cta-text: #f5f5f5;;;;;;
-  --secondary-cta: #ffffff;;;;;;
-  --secondary-cta-text: #1c1c1c;;;;;;
-  --accent: #e63946;;;;;;
-  --background-accent: #e8bea8;;;;;;
+  --background: #fffafa;;;;;;;
+  --card: #fff7f7;;;;;;;
+  --foreground: #1a0000;;;;;;;
+  --primary-cta: #e63946;;;;;;;
+  --primary-cta-text: #fffafa;;;;;;;
+  --secondary-cta: #ffffff;;;;;;;
+  --secondary-cta-text: #1a0000;;;;;;;
+  --accent: #f5c4c7;;;;;;;
+  --background-accent: #f09199;;;;;;;
 
   /* text sizing - set by ThemeProvider */
   /* --text-2xs: clamp(0.465rem, 0.62vw, 0.62rem);
