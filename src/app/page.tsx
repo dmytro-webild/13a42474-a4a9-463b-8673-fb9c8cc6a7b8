@@ -107,8 +107,8 @@ export default function LandingPage() {
             { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3APXYs8p19SwZgPCy0dYpDGi8Hd/professional-headshot-of-a-female-operat-1772501040681-54caa7b9.png", alt: "Client testimonial" },
             { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3APXYs8p19SwZgPCy0dYpDGi8Hd/professional-headshot-of-a-male-marketin-1772501040716-4871b6bc.png", alt: "Client testimonial" }
           ]}
-          ratingAnimation="entrance-slide"
-          avatarsAnimation="entrance-slide"
+          ratingAnimation="slide-up"
+          avatarsAnimation="slide-up"
           useInvertedBackground={false}
         />
       </div>
